@@ -1,0 +1,9 @@
+language = "bash"
+run = "./run.sh"
+
+[nix]
+pkgs = ["python310Packages.gunicorn", "nodejs-18_x"]
+
+[unitTest]
+language = "bash"
+
